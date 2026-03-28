@@ -1,0 +1,18 @@
+<svg viewBox="0 0 280 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vg-light" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <!-- Mark -->
+  <path d="M8 5 L22 43" stroke="url(#vg-light)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 5 L22 43" stroke="url(#vg-light)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="8" cy="5" r="4.5" fill="#2563EB"/>
+  <circle cx="36" cy="5" r="4.5" fill="#2563EB"/>
+  <circle cx="22" cy="43" r="5.5" fill="#06B6D4"/>
+  <circle cx="22" cy="43" r="2.75" fill="#FAFBFF"/>
+  <!-- Wordmark -->
+  <text x="56" y="34" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="700" fill="#0F172A">Vector</text>
+  <text x="156" y="34" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="28" font-weight="700" fill="#2563EB">DNS</text>
+</svg>
