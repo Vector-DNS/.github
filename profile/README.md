@@ -44,3 +44,8 @@ VectorDNS is a DNS lookup, monitoring, and domain intelligence platform. We help
     <img src="https://img.shields.io/badge/vectordns.io-2563EB?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTggMTIgTDUwIDg4IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODIgMTIgTDUwIDg4IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxOCIgY3k9IjEyIiByPSIxMiIgZmlsbD0id2hpdGUiLz48Y2lyY2xlIGN4PSI4MiIgY3k9IjEyIiByPSIxMiIgZmlsbD0id2hpdGUiLz48Y2lyY2xlIGN4PSI1MCIgY3k9Ijg4IiByPSIxMyIgZmlsbD0id2hpdGUiLz48L3N2Zz4=&logoColor=white" alt="VectorDNS" />
   </a>
 </p>
+<p align="center">
+  <a href="https://vectordns.dev">
+    <img src="https://img.shields.io/badge/vectordns.io-2563EB?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTggMTIgTDUwIDg4IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODIgMTIgTDUwIDg4IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxOCIgY3k9IjEyIiByPSIxMiIgZmlsbD0id2hpdGUiLz48Y2lyY2xlIGN4PSI4MiIgY3k9IjEyIiByPSIxMiIgZmlsbD0id2hpdGUiLz48Y2lyY2xlIGN4PSI1MCIgY3k9Ijg4IiByPSIxMyIgZmlsbD0id2hpdGUiLz48L3N2Zz4=&logoColor=white" alt="VectorDNS Enterprise" />
+  </a>
+</p>
